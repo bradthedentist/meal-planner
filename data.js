@@ -140,6 +140,16 @@ const RECIPES = {
       "Grilled cheese: put ghost pepper or pepper jack cheese between slices of bread. Use one cheese option, not both.",
       "Grilled cheese: heat a dry nonstick skillet over medium-low heat. Cook the sandwiches, turning carefully, until the bread is toasted on both sides and the cheese is melted. Cut and serve with the hot tomato soup.",
     ], { by: "Bon Appétit", src: "https://www.bonappetit.com/recipe/tomato-grilled-cheese-soup", serves: 8, note: "Romy's adaptation; the source credit is retained. Source amounts are kept where applicable: at 4 servings use 1 tbsp tomato paste, 28 oz tomatoes (fresh OR crushed fire-roasted), up to 2 cups optional broth, ½ bay leaf, 8 slices bread and 8 oz cheese. Broth is only needed if the soup is too thick." }),
+    // Romy (Dec 12, 2026): "Also, let's add a receipe to Friday."
+    R("fri2", "Zucchini, Potato & Ground Beef Bake", "Romy's recipe: sliced potatoes, zucchini, diced onion and browned ground beef baked with shredded cheese and a little milk or heavy cream.", "About 30 min in the oven, plus cooking the potatoes and browning the beef", [
+      "3||zucchini~zucchini|pr", "5||gold potato (5–6, or 3 big ones)~gold potatoes (5–6, or 3 big ones)|pr", "1||onion~onions|pr",
+      "1|pack|shredded cheese|da", "1|lb|ground beef|me", "0|-|milk or heavy cream, plus a bit of water|da", SP, PP,
+    ], [
+      "Cut the potatoes and cook them.",
+      "Brown the ground beef.",
+      "Add the cooked sliced potatoes and the sliced zucchini to a baking dish, with the diced onion, salt and pepper, and mix the shredded cheese under.",
+      "Add a bit of milk or water and heavy cream to the bottom, add cheese on top, and bake in the oven for about 30 minutes at 350°F (180°C).",
+    ], { by: "Romy Pfeifle", serves: 4 }),
   ],
   sat: [
     R("cpk1", "Crock Pot Chicken and Dumplings", "Chicken breasts slow-cooked in a creamy soup base, topped with biscuit-strip dumplings and veggies.", "5 hr 20 min", [
